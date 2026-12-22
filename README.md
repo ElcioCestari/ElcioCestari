@@ -21,7 +21,7 @@ Loja com pedidos, estoque e pagamento simulado: Java 21, Spring Boot, MongoDB, R
   [decisão medida e documentada](https://github.com/ElcioCestari/order-registration-api/blob/main/docs/adr/0002-compensacao-em-vez-de-transacao.md)
 - Testes com Testcontainers, CI, health checks e métricas Prometheus
 
-### [Checkout Platform](https://github.com/ElcioCestari/checkout-plataform)
+### [Checkout Platform](https://github.com/ElcioCestari/checkout-platform)
 Checkout de assinaturas com BFF + 3 microsserviços Spring Boot, PostgreSQL e RabbitMQ.
 - **Sem cobrança dupla:** chave de idempotência por tentativa de pagamento
 - **Sem pagamento perdido:** transactional outbox + reconciliação por eventos quando a resposta cai por timeout
